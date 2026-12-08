@@ -1,2 +1,2 @@
-Google One Pro 18 Month Bypass
+#Google One Pro 18 Month Bypass
 Tutorial untuk uji coba Gemini Pro $0 selama 12/15/18 bulan (durasi tergantung pada uji coba terlama yang tersedia untuk akun Anda) Dengan beberapa petunjuk dari seorang profesional di l站, saya menulis versi yang lebih sederhana. Cukup aktifkan uji coba Pro—tidak perlu menggabungkan uji coba lain. Ini berfungsi 100% setiap saat. 1. Pertama, unduh emulator MuMu dan gunakan image Android 12. 2. Di pengaturan image emulator, aktifkan akses root dan izin ADB. 3. Instal Google Installer di emulator, masuk ke Google Play Store, dan unduh aplikasi Google One. 4. Unduh skrip dan jalankan “Activate Pro Trial Stacking.bat” di dalamnya. 5. Halaman pembayaran $0 akan muncul. Tautan skrip 
